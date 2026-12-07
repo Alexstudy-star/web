@@ -1,0 +1,11 @@
+@use 'sass:map';
+@use '../abstracts/variables' as v;
+
+@mixin up($name) {
+  @media(min-width: map.get(v.$bp, $name)) {@content;}
+}
+
+@mixin focus-ring($color) {
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, #fff 30%, $color 70%);
+}
