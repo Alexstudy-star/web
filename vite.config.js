@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
 import handlebars from "vite-plugin-handlebars";
-import handlebars from "@tailwindcss/vite";
+import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
     input: {
