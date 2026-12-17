@@ -10,13 +10,7 @@
 }
 
 .sidebar{
-  //====================================
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2);
-  padding: var(--space-4);
-  box-shadow: var(--shadow-1);
-  //====================================
+  @include ui.surface-card(var(--space-4));
 
   &__title{
     margin: 0 0 var(--space-3);
